@@ -1,0 +1,38 @@
+{
+  "name": "jhanasona-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:init": "node scripts/init-db.js",
+    "db:migrate": "node scripts/migrate.js",
+    "worker": "node scripts/process-notifications.js",
+    "db:migrate:razorpay": "node scripts/migrate-razorpay.js"
+  },
+  "dependencies": {
+    "next": "14.2.0",
+    "react": "^18",
+    "react-dom": "^18",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^9.0.0",
+    "pg": "^8.11.3",
+    "dotenv": "^16.4.5",
+    "bcrypt": "^5.1.1",
+    "google-auth-library": "^9.6.3",
+    "razorpay": "^2.9.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/pg": "^8.11.0",
+    "typescript": "^5",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.0",
+    "@types/bcrypt": "^5.0.2"
+  }
+}
